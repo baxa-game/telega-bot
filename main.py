@@ -5,7 +5,7 @@ from aiogram.filters import CommandStart
 from aiogram.types import Message, InlineKeyboardMarkup, InlineKeyboardButton, CallbackQuery
 
 # Bot tokeningizni shu yerga yozing
-BOT_TOKEN = "8654884115:AAEA2aSHaQ2K_FW3gPsTEyCAKZh5agrMz7k"
+BOT_TOKEN = "AIP"
 
 # Loglarni sozlash
 logging.basicConfig(level=logging.INFO)
